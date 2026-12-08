@@ -15,6 +15,8 @@
 
 Online version, in Spanish, English, French and Arabic: https://civiqpass.com/es/datos and https://civiqpass.com/open-data/nationality-rules
 
+Free CCSE mock exam (the CCSE is one of the nationality steps): https://civiqpass.com/es/simulacro-ccse-gratis?utm_source=github&utm_medium=referral&utm_campaign=hero_links_202612&utm_content=gh_nationality_rules
+
 ## Licence and citation
 
 CC BY 4.0. Name CiviqPass and link https://civiqpass.com/open-data/nationality-rules
